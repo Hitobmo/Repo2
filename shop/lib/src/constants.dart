@@ -8,7 +8,7 @@ class AppConstants {
   static const String menuOption3 = '3. View Current Cart';
   static const String menuOption4 = '4. Checkout & Exit';
   static const String menuOption5 = '5. Cancel & Exit';
-  static const String menuPrompt = 'Please select an option (1-5): ';
+  static const String menuPrompt = 'Select option (1-5): ';
 
   // ===== Catalog Messages =====
   static const String catalogTitle = '--- Available Products ---';
