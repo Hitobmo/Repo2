@@ -11,7 +11,7 @@ class AppConstants {
   static const String menuPrompt = 'Select option (1-5): ';
 
   // ===== Catalog Messages =====
-  static const String catalogTitle = '--- Available Products ---';
+  static const String catalogTitle = '--- Available Productos ---';
   static const String catalogSeparator = '---------------------------';
 
   // ===== Cart Messages =====
